@@ -1,5 +1,6 @@
 import type { DadosEntrada, Meta, Movimentacao } from "../types/entrada.js";
 import { dataValida } from "../utils/data.js";
+import { paraCentavos } from "../utils/dinheiro.js";
 import { normalizarTipoMovimentacao } from "./normalizarTipoMovimentacao.js";
 
 export interface ResultadoValidacao {
@@ -18,8 +19,9 @@ function textoPreenchido(valor: unknown): valor is string {
   return typeof valor === "string" && valor.trim() !== "";
 }
 
+/** Número de pelo menos 1 centavo. Valores como 0.001 viram 0 centavos e quebrariam os cálculos. */
 function valorPositivo(valor: unknown): valor is number {
-  return typeof valor === "number" && Number.isFinite(valor) && valor > 0;
+  return typeof valor === "number" && Number.isFinite(valor) && paraCentavos(valor) > 0;
 }
 
 /**
@@ -53,7 +55,7 @@ function validarMetas(itens: unknown[], avisos: string[]): Meta[] {
     const estudanteId = item.estudanteId.trim();
 
     if (!valorPositivo(item.valorMeta)) {
-      avisos.push(`${local} (${estudanteId}) descartada: valorMeta deve ser um número maior que zero.`);
+      avisos.push(`${local} (${estudanteId}) descartada: valorMeta deve ser um número de pelo menos R$ 0,01.`);
       return;
     }
     if (estudantesComMeta.has(estudanteId)) {
@@ -97,11 +99,11 @@ function validarMovimentacoes(itens: unknown[], avisos: string[]): Movimentacao[
       return;
     }
     if (typeof item.data !== "string" || !dataValida(item.data)) {
-      avisos.push(`${descricao} descartada: data "${String(item.data)}" não está no formato AAAA-MM-DD.`);
+      avisos.push(`${descricao} descartada: data "${String(item.data)}" não é uma data real no formato AAAA-MM-DD.`);
       return;
     }
     if (!valorPositivo(item.valor)) {
-      avisos.push(`${descricao} descartada: valor deve ser um número maior que zero.`);
+      avisos.push(`${descricao} descartada: valor deve ser um número de pelo menos R$ 0,01.`);
       return;
     }
 
