@@ -1,0 +1,22 @@
+{
+  "name": "edumind-metas-poupanca",
+  "version": "1.0.0",
+  "description": "Módulo de metas de poupança: processa metas e movimentações de estudantes e calcula saldo, percentual e conquistas.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "tsx src/index.ts",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vitest": "^5.1.2"
+  }
+}
