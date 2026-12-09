@@ -1,0 +1,160 @@
+{
+  "avisosDaEntrada": [],
+  "estudantes": [
+    {
+      "estudanteId": "E01",
+      "meta": {
+        "descricao": "Fone de ouvido",
+        "valorMeta": 200
+      },
+      "saldo": 115,
+      "depositosPorCategoria": {
+        "mesada": 50,
+        "trabalho": 25,
+        "presente": 50
+      },
+      "percentualMeta": 57.5,
+      "conquistas": [
+        "Primeiro passo",
+        "Constância",
+        "Meio caminho"
+      ],
+      "avisos": []
+    },
+    {
+      "estudanteId": "E02",
+      "meta": {
+        "descricao": "Curso de desenho online",
+        "valorMeta": 300
+      },
+      "saldo": 100,
+      "depositosPorCategoria": {
+        "mesada": 80,
+        "venda": 35
+      },
+      "percentualMeta": 33.33,
+      "conquistas": [
+        "Primeiro passo"
+      ],
+      "avisos": []
+    },
+    {
+      "estudanteId": "E03",
+      "meta": {
+        "descricao": "Mochila nova",
+        "valorMeta": 150
+      },
+      "saldo": 0,
+      "depositosPorCategoria": {},
+      "percentualMeta": 0,
+      "conquistas": [],
+      "avisos": [
+        "Estudante sem movimentações."
+      ]
+    },
+    {
+      "estudanteId": "E04",
+      "meta": {
+        "descricao": "Ingresso de show",
+        "valorMeta": 180
+      },
+      "saldo": -17.5,
+      "depositosPorCategoria": {
+        "mesada": 20
+      },
+      "percentualMeta": 0,
+      "conquistas": [
+        "Primeiro passo"
+      ],
+      "avisos": [
+        "Saldo negativo: as retiradas superam os depósitos."
+      ]
+    },
+    {
+      "estudanteId": "E05",
+      "meta": {
+        "descricao": "Livro de programação",
+        "valorMeta": 120
+      },
+      "saldo": 60,
+      "depositosPorCategoria": {
+        "mesada": 30,
+        "trabalho": 30
+      },
+      "percentualMeta": 50,
+      "conquistas": [
+        "Primeiro passo",
+        "Meio caminho"
+      ],
+      "avisos": []
+    },
+    {
+      "estudanteId": "E06",
+      "meta": {
+        "descricao": "Bicicleta usada",
+        "valorMeta": 100
+      },
+      "saldo": 150,
+      "depositosPorCategoria": {
+        "trabalho": 40,
+        "mesada": 35,
+        "venda": 45,
+        "presente": 30
+      },
+      "percentualMeta": 150,
+      "conquistas": [
+        "Primeiro passo",
+        "Constância",
+        "Meio caminho"
+      ],
+      "avisos": []
+    },
+    {
+      "estudanteId": "E07",
+      "meta": {
+        "descricao": "Jogo de videogame",
+        "valorMeta": 250
+      },
+      "saldo": -23,
+      "depositosPorCategoria": {},
+      "percentualMeta": 0,
+      "conquistas": [],
+      "avisos": [
+        "Saldo negativo: as retiradas superam os depósitos."
+      ]
+    },
+    {
+      "estudanteId": "E08",
+      "meta": {
+        "descricao": "Tênis de corrida",
+        "valorMeta": 90
+      },
+      "saldo": 45,
+      "depositosPorCategoria": {
+        "mesada": 30.3,
+        "venda": 14.7
+      },
+      "percentualMeta": 50,
+      "conquistas": [
+        "Primeiro passo",
+        "Meio caminho"
+      ],
+      "avisos": []
+    },
+    {
+      "estudanteId": "E09",
+      "meta": null,
+      "saldo": 100,
+      "depositosPorCategoria": {
+        "mesada": 100
+      },
+      "percentualMeta": null,
+      "conquistas": [
+        "Primeiro passo"
+      ],
+      "avisos": [
+        "Estudante sem meta cadastrada: percentual e conquista Meio caminho não se aplicam."
+      ]
+    }
+  ]
+}
