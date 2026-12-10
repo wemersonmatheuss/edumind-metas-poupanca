@@ -67,6 +67,7 @@ Outros comandos úteis:
 | Comando | O que faz |
 |---|---|
 | `npm run test:watch` | Roda os testes de novo a cada arquivo salvo |
+| `npx vitest run (caminho do arquivo)` | Roda os testes que estão dentro do arquivo selecionado |
 | `npx vitest run --reporter=verbose` | Mostra o nome de cada teste |
 | `npx vitest run -t "caso de borda"` | Roda só os testes cujo nome contém o texto |
 | `npm run typecheck` | Verifica os tipos do TypeScript sem executar nada |
